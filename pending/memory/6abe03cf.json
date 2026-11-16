@@ -1,0 +1,56 @@
+{
+  "id": "6abe03cf",
+  "subsystem": "memory",
+  "action": "batch",
+  "summary": "background review consolidation (batch on memory): - patch span '312:a172 imp3 new t45 AI Marketing Video(l162,h73,cal270-274);task37 ans517.' -> '312:a172 imp3 new t45 AI Marketing Video(l162,h73,cal",
+  "origin": "background_review",
+  "created_at": 1794717768.4842052,
+  "payload": {
+    "action": "batch",
+    "target": "memory",
+    "operations": [
+      {
+        "action": "patch",
+        "content": "312:a172 imp3 new t45 AI Marketing Video(l162,h73,cal270-274);task37 ans517; 312 same-id rdeliv->dedup endpoint zero-write (stray noop 584 extra-584del).",
+        "old_text": "312:a172 imp3 new t45 AI Marketing Video(l162,h73,cal270-274);task37 ans517.",
+        "matched_entry": "Fillers r1:a235-260/c359-395;41 triples thru a314/c483. 312:a172 imp3 new t45 AI Marketing Video(l162,h73,cal270-274);task37 ans517. 313:a233 314d2:a181 r1->4;DELETED t44(casc l160/164,h72/75);cal460-461;313p5:c581,436rd:c486,366:a319/493,368:324/c498+500,369:323/499+501r,372:a328/507,383:a336/515,387:a339/c528+531,463:a191/c536,410:a356/553"
+      },
+      {
+        "action": "patch",
+        "content": "312ai_q x544del,",
+        "old_text": "312 ai_q rd:c544,",
+        "matched_entry": "425/426/430:c476/480/481,394:a316/485,431:a313/482,393:a315/c484,429:a318/489-490,432:a317/488,375:a322/497,376:a321/496,371:a320/495,378:a326/c505,382:a325/502,373:a327/506,381:a331/512,379:a333/511,384:a332/510,377:a329/509,386:a330/508;385:a337/c516,521,530r2,383:a336/c519,390:a334/513rd517,380:a335/514,518,522,389:a340/529,388:a338/527,397:a342/534;392:a341/532;396:a344/537,391:a343/538;325rd2:a251/c535+566,325rd3:c574,399:a345/539,398:a346/541,335rd:a259/540,406:a347/543,330rd:/542,402:a348/545rd:573,400:a351/546,395:a349/547;312 ai_q rd:c544,402:a348/545,415:a354/551,403:a355/552,404:a353/550,401:a352/549,414:a350/548,422:a358/555,420:a362/559,405:a357/554,418:a361/558,416:a360/557,423:a359/556,417:a363/560,419:a364/561,370:a367/c564,370rd:c565,365:a366/563,367:a365/562"
+      },
+      {
+        "action": "patch",
+        "content": "t39 react+reuse (l154,h68,c227-235)",
+        "old_text": "t39 react+reuse (l154,h68,cal227-235)",
+        "matched_entry": "305+replay: anal.159 t39 react+reuse (l154,h68,cal227-235). 311 fatigue: anal.164 imp3, t3 upd (l155,h31,cal236-239). 308 decision: anal.163 imp4; t12 hold dual-gate PH-verdict+kian, t28 Friday-ship deadline imp3→4, t30 freeze-vs-ship tension; links156-158, hist69/70, cal240-249, task36 pm gated FAQ-ship. 309: a165; t13 checklist-act (l159,h71); routed pm39@t13(c420)"
+      },
+      {
+        "action": "patch",
+        "content": "t3 upd (l155,h31,c236-239)",
+        "old_text": "t3 upd (l155,h31,cal236-239)",
+        "matched_entry": "305+replay: anal.159 t39 react+reuse (l154,h68,c227-235). 311 fatigue: anal.164 imp3, t3 upd (l155,h31,cal236-239). 308 decision: anal.163 imp4; t12 hold dual-gate PH-verdict+kian, t28 Friday-ship deadline imp3→4, t30 freeze-vs-ship tension; links156-158, hist69/70, cal240-249, task36 pm gated FAQ-ship. 309: a165; t13 checklist-act (l159,h71); routed pm39@t13(c420)"
+      },
+      {
+        "action": "patch",
+        "content": "t12 hold PH-verdict+kian dual-gate, t28 Friday-ship 3→4, t30 freeze-vs-ship; l156-158,h69/70,c240-249,task36 gated FAQ-ship.",
+        "old_text": "t12 hold dual-gate PH-verdict+kian, t28 Friday-ship deadline imp3→4, t30 freeze-vs-ship tension; links156-158, hist69/70, cal240-249, task36 pm gated FAQ-ship.",
+        "matched_entry": "305+replay: anal.159 t39 react+reuse (l154,h68,c227-235). 311 fatigue: anal.164 imp3, t3 upd (l155,h31,c236-239). 308 decision: anal.163 imp4; t12 hold dual-gate PH-verdict+kian, t28 Friday-ship deadline imp3→4, t30 freeze-vs-ship tension; links156-158, hist69/70, cal240-249, task36 pm gated FAQ-ship. 309: a165; t13 checklist-act (l159,h71); routed pm39@t13(c420)"
+      },
+      {
+        "action": "patch",
+        "content": "r3-r6 noop c575/578/580/585 extra-del-next",
+        "old_text": "r3 c575,r4 c578,r5 c580,r6(REISSUE-P6,7th del)c585",
+        "matched_entry": "313 delete-proxy-topic cmd: a233 imp4; no proxy topic store-wide; task42 pm gated on appr 14 (msg 524; founder answer=unblock); cal567-569,r3 c575,r4 c578,r5 c580,r6(REISSUE-P6,7th del)c585; replays=a233 chk+noop row only."
+      },
+      {
+        "action": "patch",
+        "content": "390:a334/513rd517",
+        "old_text": "390:a334/513rd517,380:a335/514,518,522,389:a340/529",
+        "matched_entry": "425/426/430:c476/480/481,394:a316/485,431:a313/482,393:a315/c484,429:a318/489-490,432:a317/488,375:a322/497,376:a321/496,371:a320/495,378:a326/c505,382:a325/502,373:a327/506,381:a331/512,379:a333/511,384:a332/510,377:a329/509,386:a330/508;385:a337/c516,521,530r2,383:a336/c519,390:a334/513rd517,380:a335/514,518,522,389:a340/529,388:a338/527,397:a342/534;392:a341/532;396:a344/537,391:a343/538;325rd2:a251/c535+566,325rd3:c574,399:a345/539,398:a346/541,335rd:a259/540,406:a347/543,330rd:/542,402:a348/545rd:573,400:a351/546,395:a349/547;312ai_q x544del,402:a348/545,415:a354/551,403:a355/552,404:a353/550,401:a352/549,414:a350/548,422:a358/555,420:a362/559,405:a357/554,418:a361/558,416:a360/557,423:a359/556,417:a363/560,419:a364/561,370:a367/c564,370rd:c565,365:a366/563,367:a365/562"
+      }
+    ]
+  }
+}

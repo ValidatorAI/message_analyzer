@@ -1,0 +1,32 @@
+{
+  "identity": {
+    "root": "/home/siavash/.hermes/hermes-agent",
+    "home": "/home/siavash/.hermes/profiles/message_analyzer",
+    "head": "67481b6f37615e58f1434ba6a1528e4c6e9b754c",
+    "origin": "https://github.com/NousResearch/hermes-agent.git",
+    "branch": "main",
+    "channel": "stable",
+    "embedded": null,
+    "branchOverride": false,
+    "channelProtocol": 1,
+    "forwardOnly": true
+  },
+  "ts": 1792475626.841641,
+  "status": {
+    "supported": true,
+    "hermesRoot": "/home/siavash/.hermes/hermes-agent",
+    "behind": 0,
+    "commits": [],
+    "currentSha": "67481b6f37615e58f1434ba6a1528e4c6e9b754c",
+    "currentBranch": "main",
+    "dirty": true,
+    "channel": "stable",
+    "fetchedAt": 1792475626841,
+    "targetSha": "67481b6f37615e58f1434ba6a1528e4c6e9b754c",
+    "updateAvailable": false,
+    "sourceVersion": "0.22.2",
+    "buildId": null,
+    "aheadOfRelease": true,
+    "rollback": false
+  }
+}
